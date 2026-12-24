@@ -1,20 +1,20 @@
 nebula-update 1
 1 MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEO7ac27fZfCIWuV9H6whxlzBxiXfM+hkmyguI/Ch7fZ13jOpLym1fBQzREuOAAuwqo2KE9SKT6pu2SUS5IXEsLA== IQoJEFxClX22G54ZIN6ix89iCwB9SPDnU4V2WYUsaSj9VJ6b5q68lruTCp6G/NWJ5JbheuPILROSfMu2b/ogiw==
-Bp4/46zXn1hbnCIPjwTzOzqObg2JMBDrKaQTW76FI2EQ5QapR1eKUaq8Zl14CmpdapI03gZAKX5REQjulgIw6g==
+5+O1q/u1m34YKT50kt27siWbN2CiPO/Ym6g+DpgvKENgZzUAsrsT8+bn07tZwvvtvEsQcpYhXhtE6tVHTDHyOQ==
 {
   "game": "NebulaWamaArmada",
   "system": "win-x64",
   "channel": "test",
-  "version": "0.2.1",
-  "api": 4,
+  "version": "0.4.0",
+  "api": 6,
   "from": "https://updates.nebulawama.com/",
   "files": [
     {
       "name": "HOW-TO-PLAY.txt",
-      "size": 4109,
-      "sha": "50ab0d97b68d4b0ae80fb8159f66409fff85a690c41c098d95fda5c577d6e6de",
-      "packedSize": 2009,
-      "packedSha": "fa9c0b7e4da5e456227e7b14bd653a4ff390dce57b5146e5983c98e46d384362"
+      "size": 5185,
+      "sha": "78055a274d22b88b397f004de28a2fdd734ef76caae4af900265883ba645963f",
+      "packedSize": 2436,
+      "packedSha": "93fe843c628656df5c130d2c58e4af1f389ced81be9a2053f45753099821e43d"
     },
     {
       "name": "LiteNetLib.dll",
@@ -82,23 +82,23 @@ Bp4/46zXn1hbnCIPjwTzOzqObg2JMBDrKaQTW76FI2EQ5QapR1eKUaq8Zl14CmpdapI03gZAKX5REQju
     {
       "name": "Nebula.Client.deps.json",
       "size": 32103,
-      "sha": "020b3934f9116397bbacbfa7a1679ee74bb676f34fe6da91e68525cf1be580f0",
-      "packedSize": 2791,
-      "packedSha": "e301eb3f4ce9d4548dbcb498a7559ee241c5976ab7aa3213ca5e7abf98c7818a"
+      "sha": "b477a1aa15da65ebfa3d733dd277bfbe70a7a51c2d05afa99e03e793da90352f",
+      "packedSize": 2788,
+      "packedSha": "aa6bf8bacdf3a458ad8faf40fea21f2f806febc19a4f2eefd3d37cb4539898dd"
     },
     {
       "name": "Nebula.Client.dll",
-      "size": 1040896,
-      "sha": "a80c74ebf90eca5ae140d99d3b9e502693d9411ff99cc87ca63d982c404ee3a5",
-      "packedSize": 800348,
-      "packedSha": "1c33fb01383fecfc403bcd87833af531894c6f2e99549c165e64207bd0756b3a"
+      "size": 1102336,
+      "sha": "2d41b103158c9a8f62d40a5ae76e255c05ab02bedfbb8d51e520829638d41a8b",
+      "packedSize": 826285,
+      "packedSha": "10d2c30a9282f6ab2292ae41976ef73b30ba8b27666d62771e1641ea85e083ae"
     },
     {
       "name": "Nebula.Client.exe",
       "size": 230400,
-      "sha": "41ccfa5b8db148ca6c281e2615d855eaaf1ec7896fc27d51a08343b3cf028f1e",
-      "packedSize": 105008,
-      "packedSha": "200b4b285db3aa90f6b9ac3b40e6812d3369a515822b197046f771a459bb9899"
+      "sha": "140bf32a789a6a8a0b0475be5f7c0bbad8b506bb439c390143dbe38c7a0d4e26",
+      "packedSize": 105004,
+      "packedSha": "3480943bcf18dd34928389716c88f19362770c2968c1b3220dde48ecd5e397d2"
     },
     {
       "name": "Nebula.Client.runtimeconfig.json",
@@ -109,24 +109,24 @@ Bp4/46zXn1hbnCIPjwTzOzqObg2JMBDrKaQTW76FI2EQ5QapR1eKUaq8Zl14CmpdapI03gZAKX5REQju
     },
     {
       "name": "Nebula.Contracts.dll",
-      "size": 235520,
-      "sha": "c14c36be4d09f8420c59b5ccecb8801547a95bd4684ab87bc7e33418aeb9c6cc",
-      "packedSize": 76597,
-      "packedSha": "755d66f110c9cace4297ae6d9841de63bee45d63ab02a3ac538178e2e0e6ef3c"
+      "size": 258560,
+      "sha": "1a944a9745944cc8a33c9ba48e8d1033ab889e76b261ba77e8b25cd446ea08a4",
+      "packedSize": 82971,
+      "packedSha": "ecc15c5d450cc9d7679c8b5e23008ffa437080539196934b2b8844b845c330e3"
     },
     {
       "name": "Nebula.Net.dll",
-      "size": 111104,
-      "sha": "cd5928d42f0e2dc7696f6f88b2adda61eac3dec9ac8b9b2d98dfae8d0c5c02b7",
-      "packedSize": 50775,
-      "packedSha": "b009ad3735e5a46370c96fec5234bc19a8f0a04d8e1ad6a9f79b1553e1b76b90"
+      "size": 112128,
+      "sha": "baf8ba69e7151478bc11e8e3a661c180d1539a006120a66d87a6a43864ee7595",
+      "packedSize": 51296,
+      "packedSha": "f8f7266251de9803fafa113c55267a8b1ad14e2bc2c2469815011f6e5a748183"
     },
     {
       "name": "Nebula.Platform.dll",
-      "size": 92160,
-      "sha": "3be4abd9b5fdbeffc9984937e79f5959235dff72002191cadfc1eba3b764055b",
-      "packedSize": 39182,
-      "packedSha": "c8a78bdb67768ede04197dbf03f49c69d8355067a12b4090c4cdaaf6a6338230"
+      "size": 107520,
+      "sha": "d59dff7fe16fe4454e50cd73aff6f16fafca6ac10661e665462cd03208aca712",
+      "packedSize": 44604,
+      "packedSha": "c025554b2acddce5601f3161d3dbf42281ebfb32e7f9d1e1e84a3fe27cab7dcf"
     },
     {
       "name": "SDL2.dll",
@@ -1422,6 +1422,370 @@ Bp4/46zXn1hbnCIPjwTzOzqObg2JMBDrKaQTW76FI2EQ5QapR1eKUaq8Zl14CmpdapI03gZAKX5REQju
       "sha": "7d991d18da00ce87eabb7a3b3c785b4ecf8dbc590ae298e492d4bab164cf5fbd",
       "packedSize": 47,
       "packedSha": "20619804d3c192b3a4e3c53f85e3325c4dae8442a53a964fb09532aaaae42373"
+    },
+    {
+      "name": "sound-big-explosion-1.wav",
+      "size": 144474,
+      "sha": "e4b0d9f153945555c73225c4fa2fb4ae5e485d81479a6459e34a63d01ec2774e",
+      "packedSize": 95463,
+      "packedSha": "3406ca5156a7c441b9341280cc8b3b8bdfc1eee868ad28acadbba00fbdc3c16e"
+    },
+    {
+      "name": "sound-big-explosion-dark.wav",
+      "size": 142426,
+      "sha": "0e33ff18e59b2f7e9fafe43bc1400fdedc270997cccacf5c1cff39e5cfd78504",
+      "packedSize": 57654,
+      "packedSha": "22f7e1e5ad20680f935a9e3fefed1ecd44c5a2cec10d69647de234c550ab6a5c"
+    },
+    {
+      "name": "sound-big-explosion-far.wav",
+      "size": 142426,
+      "sha": "7dd9f448fc3822d023c1ebc28e9db7c1d9805926a33438287255c2cf560a4f04",
+      "packedSize": 69041,
+      "packedSha": "10e74de53d8c41a29778b4ed3e90755b8fee453ccb1d08bd5362778076f3eb8a"
+    },
+    {
+      "name": "sound-bomber-hit-1.wav",
+      "size": 29786,
+      "sha": "260b210e5196aece26f1586acd6f79ea568150a16e27def4ef8ff8c0d6d57974",
+      "packedSize": 10259,
+      "packedSha": "7b149c8dc72bd434f44937de7dcd7c86fa128e08a726dcfaf49a06745dc3dc14"
+    },
+    {
+      "name": "sound-bomber-hit-dark.wav",
+      "size": 28762,
+      "sha": "ec0666bda425901e47dc8e8a1f0defa7972bfe43f52671f3efba390618eb432f",
+      "packedSize": 8152,
+      "packedSha": "f0056cd049b2b627b4cb18373d2a7269bcd609142b56824c1158521742e2dabe"
+    },
+    {
+      "name": "sound-bomber-hit-far.wav",
+      "size": 28762,
+      "sha": "25b69892233971e3bf1bbb03339d6338d304a4a1abf9ca1b7fa9633c34033344",
+      "packedSize": 9428,
+      "packedSha": "f0213bfa6e953b95717c81c4eac615e2975990edba72127d4260b765bda34aa9"
+    },
+    {
+      "name": "sound-engine-pulse-1.wav",
+      "size": 46170,
+      "sha": "d993bdc9c90621f7fd98fc0904315bf8336ba6ee66ee50c957e63f9fa1067d8d",
+      "packedSize": 19813,
+      "packedSha": "65199b0e93d68f2234bfbd5c9eefb5ac95cf1c4c77c71920e95e1b8958a5db5f"
+    },
+    {
+      "name": "sound-engine-pulse-dark.wav",
+      "size": 45658,
+      "sha": "b7df77daf982d27f09c3e1adb1fdd994c7f73e6f026a81d9b06503a25ab7fe91",
+      "packedSize": 15493,
+      "packedSha": "649e8c12a263ff7be8b77f9cf1eb710fa575a346d563e4fe3fb083d4c39f7de2"
+    },
+    {
+      "name": "sound-engine-pulse-far.wav",
+      "size": 45658,
+      "sha": "ca46639c642fe958a318566c02380edbe26bf150f05b8a8db7a40f35c703d61f",
+      "packedSize": 17530,
+      "packedSha": "8b87821f842fc852e219441caa964a5b59707f33ffc904c5f22ff43b3ff951ab"
+    },
+    {
+      "name": "sound-fighter-shot-1.wav",
+      "size": 7770,
+      "sha": "14386c7f06eb99935af57a9828c7870a5a53611bbaa9e521ca1e8232627c2929",
+      "packedSize": 3371,
+      "packedSha": "b3fa114fc157c8a350fe85c374c37b1bbff9c49585eb1287f9bd596fe82780cc"
+    },
+    {
+      "name": "sound-fighter-shot-2.wav",
+      "size": 7770,
+      "sha": "5282b8d7b14ab7a9b1caf503be94285cfef1ab049d80173255dd2764235a5304",
+      "packedSize": 3357,
+      "packedSha": "9830f8fce817f1c7b85bffbf66fb7d70b942bd34b20d63d104b2be8e1be25066"
+    },
+    {
+      "name": "sound-fighter-shot-3.wav",
+      "size": 7770,
+      "sha": "19d95cd38c6493fc19a9287f3964e5c6ed4da823c5e8a1dcd70689cd489e1a0a",
+      "packedSize": 3150,
+      "packedSha": "32c2f8138f5ad7cc160745f794f16b5e4cac2cf984e4d93915ecc562afc972ce"
+    },
+    {
+      "name": "sound-fighter-shot-dark.wav",
+      "size": 7258,
+      "sha": "d2584dc64fa9b47294d98c38f173f73341e3cf2745108bda2aedac675bcf3050",
+      "packedSize": 2490,
+      "packedSha": "19275651fe62b66062025d8702e2c11888f0be986b700069e192cabcba7448e8"
+    },
+    {
+      "name": "sound-fighter-shot-far.wav",
+      "size": 7258,
+      "sha": "e72a0ce63346eeb3b66f02cb44208e9fb26b9807b91e4d7d4300484df9822348",
+      "packedSize": 2928,
+      "packedSha": "0893c1149198be4c46c557c81c3f522385dfd151689945f9437bab451d8c2f44"
+    },
+    {
+      "name": "sound-hit-unseen-dark.wav",
+      "size": 26714,
+      "sha": "95dec615e05fe56d2a42bfa674a233a69f7d8b7752a57344e03416bf92631cc7",
+      "packedSize": 5496,
+      "packedSha": "59441a813e67f9bd701009c401876b23685e1a4ef9e1f6f346155596598a74ea"
+    },
+    {
+      "name": "sound-menu-click-1.wav",
+      "size": 4698,
+      "sha": "e3fec62e13782c5385489007137f211d7b8640a4b525b703c10c2d83f914d07e",
+      "packedSize": 2367,
+      "packedSha": "73593cd5c1db2ba0a70573a409c98d2b88607cfbf11101b928471c25aaf44bc6"
+    },
+    {
+      "name": "sound-missile-impact-1.wav",
+      "size": 39002,
+      "sha": "73949bea7582a03e4723e315ddf7844e1cd7bf02428290e9dc6dae8c96819cf9",
+      "packedSize": 19103,
+      "packedSha": "e2a0ab163e6f1cd1b49809627a8b5bd3594c6f29d20daf6ca82cc09ac57ed14f"
+    },
+    {
+      "name": "sound-missile-impact-dark.wav",
+      "size": 39002,
+      "sha": "e11a00d2f1e13ea2880010c138122edb3b508622abf6e7426bc2d7cafeea90e3",
+      "packedSize": 12229,
+      "packedSha": "d3159d07284c08066716ac2b3284004c564dc6850a791faeee8b2080200f9877"
+    },
+    {
+      "name": "sound-missile-impact-far.wav",
+      "size": 39002,
+      "sha": "b6c4acc336347c6480e5bcfb831bf8a5b029945fa2ea14a7499b70baac94bd78",
+      "packedSize": 14694,
+      "packedSha": "3e31ee7c3bd3eec93602d292ea1af8cc9492f7dfe1bd3ff18b620d71cb1b251e"
+    },
+    {
+      "name": "sound-missile-launch-1.wav",
+      "size": 23642,
+      "sha": "7ff4a6a9eee227454ee5d5a2263fab6bcaba5e69be6a9c67772a1b86e9cdb60c",
+      "packedSize": 17152,
+      "packedSha": "72f5e27f1ab08cecf2c43b62516d5742728386a73a8ae0ebce4d0e1c1d37ca3c"
+    },
+    {
+      "name": "sound-missile-launch-dark.wav",
+      "size": 23642,
+      "sha": "ee64a71c2ff9fb40ad190759561c3e676d9109ac770f4c7fbc562f3fea4f5695",
+      "packedSize": 11348,
+      "packedSha": "9546e0a19d16e41c745233d6435eaed18d08a0cf4b2ea190412c61c5dc3cf8b4"
+    },
+    {
+      "name": "sound-missile-launch-far.wav",
+      "size": 23642,
+      "sha": "549837f7cae3bfcc39e824ec28fc1c0e9498254fcd7e009f2d00000d31f98443",
+      "packedSize": 13208,
+      "packedSha": "6898e94642d957f4b8fe6b864498172eebd819044ee17db3a98fa64a113d761c"
+    },
+    {
+      "name": "sound-music-bridge-at-night.wav",
+      "size": 2147418,
+      "sha": "a4e0b10a9167620947e66949f5e75be861fd14377c1c32c36c32e72f8d021f43",
+      "packedSize": 1844428,
+      "packedSha": "08eee79713397394b9845fd3d27aacc1df9b6fb26ac7d688357b79cdd2f58e2b"
+    },
+    {
+      "name": "sound-music-first-light-fleet.wav",
+      "size": 2276442,
+      "sha": "c2168f5c3e885adb74ce74eb7a19327b687fc79eb2bf054befbf1202b8e9a511",
+      "packedSize": 1985244,
+      "packedSha": "2ee1a5071cc937ca4ef2a8718ac6842ae701a7bab75f697ae4fda40d1136307b"
+    },
+    {
+      "name": "sound-music-inside-the-cloud.wav",
+      "size": 2221146,
+      "sha": "a9e37af771cc9cc4b48e01f5b3ee1bf9f6b2fb92d78f03dab236ffa01cdbdf92",
+      "packedSize": 1929975,
+      "packedSha": "074076380547dab78971179791f48b03d9f68f9a4a29a9fa4f8eeae7e41ef89a"
+    },
+    {
+      "name": "sound-music-long-approach.wav",
+      "size": 2313306,
+      "sha": "e9de1fe200bc8b9deb9a2c00a13fb298cccb3ddeb9a559e8102d8990f9370f66",
+      "packedSize": 1908945,
+      "packedSha": "21441b45bd2af831e138babc4c60c71a95685d585043fff81d51eee737fe5e39"
+    },
+    {
+      "name": "sound-music-quiet-orbit.wav",
+      "size": 2266202,
+      "sha": "2ac6bfea6036555959a89e686884a3766d8f45b7c26659bab9748b6acaeb456e",
+      "packedSize": 1962115,
+      "packedSha": "aac4673051c6639e2ff96558384933377df2a0b5cf5b15d710d6ad8e1f34e187"
+    },
+    {
+      "name": "sound-music-weight-of-armada.wav",
+      "size": 2295898,
+      "sha": "7ca818792c0ab229b8e49b4b444e07dbaec111955e161ba5ed178221b4b0f7bd",
+      "packedSize": 1981730,
+      "packedSha": "9075f65b5aca140078dc34a96616237d675f8affe2697f74c6b1b180ea1ea14a"
+    },
+    {
+      "name": "sound-order-1.wav",
+      "size": 7770,
+      "sha": "618f3e9fa9dcd068cb27a42e3ca6f645ce3f32d01c820662b07eeac906e36010",
+      "packedSize": 4657,
+      "packedSha": "f2be20100bfacd65f35e63a81c3629023fa50946e532f0acbf6c6fa73bb661ea"
+    },
+    {
+      "name": "sound-ray-beam-1.wav",
+      "size": 50778,
+      "sha": "6b1a0660ad08e6e504b383a0546c77268d1e66fd254d2d1146d6c467d96643fc",
+      "packedSize": 33583,
+      "packedSha": "d8f7b4bccb6a8b9b3a080611e5424dc7fa0d73b57ab2699c71d034cc4216ac0e"
+    },
+    {
+      "name": "sound-ray-beam-dark.wav",
+      "size": 48730,
+      "sha": "d481d3a2e075f572da5894db0dd15adb70482bc63998073d60c15622ad71f012",
+      "packedSize": 18691,
+      "packedSha": "6ef8d49513f169e5b853d094b1e5f0b0e8b8f81ce637de4957645fb2c48fedf3"
+    },
+    {
+      "name": "sound-ray-beam-far.wav",
+      "size": 48730,
+      "sha": "7ca02a139957a764cde53016103e5b37135da95ff32b0d39dcc0e6694c1d59b6",
+      "packedSize": 23079,
+      "packedSha": "fe2778cc2f8edb06561b9f7d7a0436bf3448b46038754a07855907d913a0a88c"
+    },
+    {
+      "name": "sound-ray-charge-1.wav",
+      "size": 45146,
+      "sha": "1fdaa6fa8ec4ccad2614e1d56e05e2302ff29e7c6956b2aeb7702303c5248b38",
+      "packedSize": 20496,
+      "packedSha": "20ef2f32551b78373a220de79cf950b53798b17a88614b094e99329e5de9c160"
+    },
+    {
+      "name": "sound-ray-charge-dark.wav",
+      "size": 44634,
+      "sha": "2252540e757f8025656c5a7d22c9d9d97e28a3c6a99eeb76c6d837eafe2c9aff",
+      "packedSize": 13809,
+      "packedSha": "a356a9801672817b6110e4ac5ad8b5c86e199127ccdccdc9b482b3fa68536a99"
+    },
+    {
+      "name": "sound-ray-charge-far.wav",
+      "size": 44634,
+      "sha": "390119097e33da0c7185a8e773b9fd98fbee93af7c81f13e543f6c9c09b6f75b",
+      "packedSize": 16187,
+      "packedSha": "97f0ee643b7b6a0a788295ac01bf5eff308eca842bee7ff9cee29fed45aff861"
+    },
+    {
+      "name": "sound-relay-captured-1.wav",
+      "size": 37466,
+      "sha": "43390c9d62c8469a606b3336a06c930c819bccf83b5da415d25efe4490d6ce5d",
+      "packedSize": 16016,
+      "packedSha": "4603764c72106fd755983ef3539e3dbc452035badba824fe1f2ca317c5102207"
+    },
+    {
+      "name": "sound-relay-lost-1.wav",
+      "size": 42074,
+      "sha": "8573271d80cbe1308bed90e8c2b2b5739c4dcea428d0bc6e103af6540f290ac9",
+      "packedSize": 16990,
+      "packedSha": "612f021f52f06415e18db11bf1d4d1dc8c0931dc04232053d0b719b6d0458cba"
+    },
+    {
+      "name": "sound-shield-up-1.wav",
+      "size": 51290,
+      "sha": "d8c6a3072b06f52e9cc0384ed8e56e94132d5b96a720552f33c34f58a7a13fd0",
+      "packedSize": 22660,
+      "packedSha": "020f5f4bac20ac47a3df435fdf3eff6865824babacd5ca9bd24c230c0da8d612"
+    },
+    {
+      "name": "sound-shield-up-dark.wav",
+      "size": 50778,
+      "sha": "643f8e7b2a9ead405f82da2ffc1d2d0cf78329bc2cd1e21326bfd46e830dee63",
+      "packedSize": 17392,
+      "packedSha": "cc8d0f39cda29705167a70b38d08a5f50e9e5666a28182d7fe61b456ff2ade2b"
+    },
+    {
+      "name": "sound-shield-up-far.wav",
+      "size": 50778,
+      "sha": "22a22a458c620da7da214c432ca6d46f5bdccd1d0dade1a0bf40507a23b7bb6e",
+      "packedSize": 20234,
+      "packedSha": "cc06de4a0139f8a2fd35a255cf427571e2caefd9f2adfbcce0a534c9b3b1b130"
+    },
+    {
+      "name": "sound-small-explosion-1.wav",
+      "size": 30298,
+      "sha": "b8b701b0a46f6d3bf01b56992617ace68c92354b803d7fb17a8fdd81b462e735",
+      "packedSize": 13833,
+      "packedSha": "23f050a1b4805cc5b416d3fd90c94e3ee4eb8a22f5ff88fc50d22c0569bb0885"
+    },
+    {
+      "name": "sound-small-explosion-2.wav",
+      "size": 27738,
+      "sha": "4eaa7f4bafdc9a7b045b9b7523993de643d0ed52c446f91b0a75111c91d47a22",
+      "packedSize": 13126,
+      "packedSha": "e8db21eb417a6739896984eb0d43c2d6704e4d33bbc7d091b729ef1405879ac2"
+    },
+    {
+      "name": "sound-small-explosion-3.wav",
+      "size": 32858,
+      "sha": "298b4fa409a0dd2f80897778a6b8c08e4d1b31bfbfb9c05bc46bc1ba026188bf",
+      "packedSize": 14323,
+      "packedSha": "258316b6a23b561e8903c6efd3c2add1e2423d5425015e61f0783fb7e844c60c"
+    },
+    {
+      "name": "sound-small-explosion-dark.wav",
+      "size": 28762,
+      "sha": "1ada8637db7094342c5e2e89170b2bd5c47e329929d324e47c369322d00e6c33",
+      "packedSize": 8837,
+      "packedSha": "c8bf1675bcdc170ab8b7004d28aec2fcd11d66f043570722321b133c8cba9371"
+    },
+    {
+      "name": "sound-small-explosion-far.wav",
+      "size": 28762,
+      "sha": "574e69e0f3332d927aac8a6596a134aea1ce2e6ca97c14bc57d4ee7972a0390c",
+      "packedSize": 10786,
+      "packedSha": "375369f8a8546e69e7ed785d1255b8af831a611da52daeed575cf67b2af305bb"
+    },
+    {
+      "name": "sound-turret-shot-1.wav",
+      "size": 10330,
+      "sha": "b7122f54a4d20abdddd8b2ccf88ac643c5a8427063f63af6a19aa08c10d72808",
+      "packedSize": 4096,
+      "packedSha": "c96c97b3ee7f9654b3617e95439b0fdd26ea62360b8b7548c0c25dd70f52f9be"
+    },
+    {
+      "name": "sound-turret-shot-2.wav",
+      "size": 10330,
+      "sha": "77da47adf615817fadcd9f975bc3802f808bbcfb64ce6d276a74db0e0ea700cb",
+      "packedSize": 4009,
+      "packedSha": "3de153e9ee501de566e0b4e33cc6f53eecd753eb2b1cc99d31eba17da4779a9a"
+    },
+    {
+      "name": "sound-turret-shot-3.wav",
+      "size": 10330,
+      "sha": "c35ecd640bf2be0880614e0c82b5f858dcb09119eff46afb386d3f7a8785829f",
+      "packedSize": 4323,
+      "packedSha": "9d24d492f9ad47f53b4da8b002f19abc393e3a0318505aaf6c5cfd89c039fe60"
+    },
+    {
+      "name": "sound-turret-shot-dark.wav",
+      "size": 9818,
+      "sha": "e150f4f34affbb485e74f9d4b40f7ac8b75b8b5815b72144ed74fb86432d2e02",
+      "packedSize": 3284,
+      "packedSha": "81c5f2be8f737a1fa84a4f40ad09cffd973373bd54b8126ec8c099f35c8eca5b"
+    },
+    {
+      "name": "sound-turret-shot-far.wav",
+      "size": 9818,
+      "sha": "8b0b46cb55e2c686cc81311b1c92c606a84f92222f1571b0fa5e3cb764d6e09c",
+      "packedSize": 3704,
+      "packedSha": "9d256553a49cc35296c56e2308d266a6ee2fa12c3c6c9bc323645dc9f506e0d9"
+    },
+    {
+      "name": "sound-warning-hum-1.wav",
+      "size": 67162,
+      "sha": "61dba044ce4a6c069d8cf84c9ffc45c6086c46204c3c262531e21a5285bccfa7",
+      "packedSize": 27415,
+      "packedSha": "efb3ee39e12dcd56a228651d2db9c27f809fa4500d4115ec1509fa9da5845e0e"
+    },
+    {
+      "name": "sound-warning-ping-1.wav",
+      "size": 26714,
+      "sha": "44280081a84f89c7b84ea883d11981dbffa77f6752d005ce23b81afebe3242f8",
+      "packedSize": 11366,
+      "packedSha": "6b86b2f644dea62dcbe0fb71553dcb5fd1e536e0a7a980a65d57c89cc1f5fcec"
     },
     {
       "name": "updates.txt",
