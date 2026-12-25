@@ -1,20 +1,20 @@
 nebula-update 1
 1 MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEO7ac27fZfCIWuV9H6whxlzBxiXfM+hkmyguI/Ch7fZ13jOpLym1fBQzREuOAAuwqo2KE9SKT6pu2SUS5IXEsLA== IQoJEFxClX22G54ZIN6ix89iCwB9SPDnU4V2WYUsaSj9VJ6b5q68lruTCp6G/NWJ5JbheuPILROSfMu2b/ogiw==
-YjxJBKG58PooCtck5PhI1U3qFq/881P+DdCoDqy/C59A8pMSzRDcpzesk0LRMLJAdSbBTLInaAoK/Ofi4TkXAw==
+l6Yo/bj/KOwi5aLORQEFkt1Z8/3FR8Vjqe3vIrw0y0lQGd6Sf5TKc0TVXz7j9m0iui1L60yk19C+vESPpapOmw==
 {
   "game": "NebulaWamaArmada",
   "system": "win-x64",
   "channel": "test",
-  "version": "0.5.0",
-  "api": 7,
+  "version": "0.6.0",
+  "api": 8,
   "from": "https://updates.nebulawama.com/",
   "files": [
     {
       "name": "HOW-TO-PLAY.txt",
-      "size": 6134,
-      "sha": "7d7b99ee10845cad4f6521badecaea9f8b8f48a0e6045f91331b8075bdc04f46",
-      "packedSize": 2816,
-      "packedSha": "68f934cf56a8c7a48d998161a5eb374d02b91f0e51d3410d97f13b843b31434a"
+      "size": 6486,
+      "sha": "ff9e5bba4d25a4fa6bffba045c8732f36290a819f83e2f552d630bd3c0a7e872",
+      "packedSize": 2948,
+      "packedSha": "b9c8b871dd71b1accf555a5a5b2715af50ca91c78a5cf0788c56fe348f7d3f50"
     },
     {
       "name": "LiteNetLib.dll",
@@ -82,23 +82,23 @@ YjxJBKG58PooCtck5PhI1U3qFq/881P+DdCoDqy/C59A8pMSzRDcpzesk0LRMLJAdSbBTLInaAoK/Ofi
     {
       "name": "Nebula.Client.deps.json",
       "size": 32103,
-      "sha": "462e3e846ec0c78888c9439a8d34aec9364a087f0e6ea4759acdd0d3ab8fca0c",
-      "packedSize": 2788,
-      "packedSha": "4de95cc0c8318be8d3b7feb8869ed27b30877672089f92bdda0ec8114bf6fb47"
+      "sha": "790a4a70c2a9e8a5d326470e34188feaa1a4bfa362f2bba424a27e29b76c88ff",
+      "packedSize": 2787,
+      "packedSha": "b6a09f9935227cd72170a442812b5cc1164f7c1e4a58b913bf1a10ff16fc57f0"
     },
     {
       "name": "Nebula.Client.dll",
-      "size": 1115136,
-      "sha": "04b54e65089d43c35b2f8622d43c693871abc952e0f3a42229fb42a8b2bff363",
-      "packedSize": 831943,
-      "packedSha": "36b83fe785c35da4c48eb3d3a9f3eeb922730a859a5f59b6dee2386f6ce63283"
+      "size": 1130496,
+      "sha": "30c8b4dd3737f9cca172d8ede79e12787f08faf3be281849844196cc5de1602d",
+      "packedSize": 838198,
+      "packedSha": "69fae0dc68297fce22ec55bfa9815e56a329ea3533eb9e5e93f7e56996df3e82"
     },
     {
       "name": "Nebula.Client.exe",
       "size": 230400,
-      "sha": "231b28459f40f20d4a8c627d4be3d4ad2bf212ba21fffd9fca9d9a0612665722",
+      "sha": "05bd68ee34555badfa19ef40afab2e761caef5c88c2998dde586be76e87bdace",
       "packedSize": 105007,
-      "packedSha": "42b4fb85e5a21d9311cff37f8883271798be57d2946c95ed44f0f263a0c4ed3c"
+      "packedSha": "276d478ab06b00dde587f05a0ae153b171607741162ecd630818c95cd6577254"
     },
     {
       "name": "Nebula.Client.runtimeconfig.json",
@@ -109,24 +109,24 @@ YjxJBKG58PooCtck5PhI1U3qFq/881P+DdCoDqy/C59A8pMSzRDcpzesk0LRMLJAdSbBTLInaAoK/Ofi
     },
     {
       "name": "Nebula.Contracts.dll",
-      "size": 271872,
-      "sha": "cfba40f1a9985cb25a4dbfbf6c5497b16580db9e0824166b00d6b66084612989",
-      "packedSize": 86653,
-      "packedSha": "56ec460efc5a916ae3af9cb742774521dd260ea5765a0d3ff3596eedb2a5b656"
+      "size": 285184,
+      "sha": "ace23d21960815953dbc5a0953f0e92250c0b2e8c37a426a7023879b3d286a1b",
+      "packedSize": 89944,
+      "packedSha": "b095d211d3a0fe78018f27f319ac39b8fdc04f79dbb77791d8c9ea0253e6b7bd"
     },
     {
       "name": "Nebula.Net.dll",
       "size": 112128,
-      "sha": "94fddf7bbd4fb794024cffa571d0e6560533b49c7bf0bd7c41db6ead09f30d03",
-      "packedSize": 51296,
-      "packedSha": "1a24d895f63f5362e55985a97f2ee49ce02a9e98edf8a80fdefa604fb1729a19"
+      "sha": "8221f0aa662e6d39c687d89b81e80e7da7c1696bf46447524815c9ec6cdb8c14",
+      "packedSize": 51306,
+      "packedSha": "3778b914ccbef34a5f1d9bbda0f756108e05801f8c1ed7687e4f24bf8324efc3"
     },
     {
       "name": "Nebula.Platform.dll",
-      "size": 107520,
-      "sha": "08f5279ddd4bbf3d596489ae66a174a1cad3df92980cf5b7baece3e7bf675068",
-      "packedSize": 44610,
-      "packedSha": "3ea1b3a8604958c03561cb7f52a7aca980d21fc7f9c65238da08432f9ca5ae6f"
+      "size": 108032,
+      "sha": "e4458e8efce26b3f1f6c8f49073fb996ac48b76689d8f2187b2fc30615922a16",
+      "packedSize": 44823,
+      "packedSha": "714c1f56a46e72ba3f8be3a3ebec0760bc16eff9627458c233d8ad726120d7f5"
     },
     {
       "name": "SDL2.dll",
