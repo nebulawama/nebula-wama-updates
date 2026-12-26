@@ -1,11 +1,11 @@
 nebula-update 1
 1 MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEO7ac27fZfCIWuV9H6whxlzBxiXfM+hkmyguI/Ch7fZ13jOpLym1fBQzREuOAAuwqo2KE9SKT6pu2SUS5IXEsLA== IQoJEFxClX22G54ZIN6ix89iCwB9SPDnU4V2WYUsaSj9VJ6b5q68lruTCp6G/NWJ5JbheuPILROSfMu2b/ogiw==
-XsATI8wjzk6fxYkE6IpOn4x8yOBzLdZvOLIFLBESCpW0JRf8Se7R1qngzF/pdBi0IfxkHWwV3uIBtqjpGhyqmQ==
+FkF/EPFbkn0gi5tW20XcrX8zD+ELo+F5TT0b6OvGCbTVq87qmIfnx39zuFhjP9OXHnzWLSfMDGm0ur9FIkAahg==
 {
   "game": "NebulaWamaArmada",
   "system": "win-x64",
   "channel": "test",
-  "version": "0.7.4",
+  "version": "0.7.5",
   "api": 14,
   "from": "https://updates.nebulawama.com/",
   "files": [
@@ -82,23 +82,23 @@ XsATI8wjzk6fxYkE6IpOn4x8yOBzLdZvOLIFLBESCpW0JRf8Se7R1qngzF/pdBi0IfxkHWwV3uIBtqjp
     {
       "name": "Nebula.Client.deps.json",
       "size": 32103,
-      "sha": "2e48a032842b2374d02b6037a0e26a7dfcff1529ef5529710a0cf84d053ffbf5",
-      "packedSize": 2786,
-      "packedSha": "3677f1bd7d632a02f6ff928936e241df73c97416966d115eb7b2b02d75238103"
+      "sha": "63133f3a0f6ef3613e368dc7f95523ff2cfecc3de524eb9e3616d8778aac2d27",
+      "packedSize": 2788,
+      "packedSha": "108022247d591a5932bd62c917529bf92ccb13ad14a7160e23090c18c2d59869"
     },
     {
       "name": "Nebula.Client.dll",
-      "size": 1520640,
-      "sha": "c6c9e1bc56006d46b2065100fb24837606e14238a42901908c935f38ba1a6908",
-      "packedSize": 1137556,
-      "packedSha": "216260dfb0ab1c489af11cc504fdbf1b3431a1070457a459b49852dcbd4feb7e"
+      "size": 1845760,
+      "sha": "58196d1b7f100e6e8a23d82d0388cfa7a5a074b2d2206ed7aeb4cfab7c78ef6b",
+      "packedSize": 1225538,
+      "packedSha": "e1c56f2f94c99cdc913cad2f7bd52f870fae7c43d474ec665892218c3c89b3ca"
     },
     {
       "name": "Nebula.Client.exe",
       "size": 230400,
-      "sha": "f336eb4fd52e9fa590fcfb091193653516caea52669748226858d8bb905652dc",
-      "packedSize": 105009,
-      "packedSha": "45006012e2217f985c41a76119da310c3cfe2c0e820ed64734f8f2279adf3732"
+      "sha": "9e76a0cc2845d8847aa20174b6ec0bbd3a40eb8e6e1ddc9529bfe76884151a27",
+      "packedSize": 105008,
+      "packedSha": "491d44376ff8a00884b7ab0d484d148e7e72576546248b10163a7fe26f4a490e"
     },
     {
       "name": "Nebula.Client.runtimeconfig.json",
@@ -110,23 +110,23 @@ XsATI8wjzk6fxYkE6IpOn4x8yOBzLdZvOLIFLBESCpW0JRf8Se7R1qngzF/pdBi0IfxkHWwV3uIBtqjp
     {
       "name": "Nebula.Contracts.dll",
       "size": 423936,
-      "sha": "37a2ad3aa22943e08ce55e7ae667559f9aacf8e7b1786c28c94da890a363c22b",
+      "sha": "fa58f912696d6fc8b500a07d305228d184689efaa4eb9076764c1e778e4f9658",
       "packedSize": 129205,
-      "packedSha": "a3a2750efa3260267f993bce290e33875b3d7877fe1b9a0c614613ac8c41f588"
+      "packedSha": "5a1c6bbe845047667965f6aea641e796c9271aa597db9d3d79c6c22186a9a0b2"
     },
     {
       "name": "Nebula.Net.dll",
       "size": 102912,
-      "sha": "8fe23c0ec7f00e990c8de828608e037df7e68f39aeadd7198b60ad22e6cac725",
-      "packedSize": 46132,
-      "packedSha": "bee20cb02f54460865e6f288e67ee695f1c96489bf78490310b1c617e2f98ea7"
+      "sha": "79d54111eab5abbc475c2eb8ef2069e353fa01383a15a9526204caf0d61e7e13",
+      "packedSize": 46134,
+      "packedSha": "44e7effb32824d017994ad4647ededd2b917d8eacad06d76cd04421d1b6e317d"
     },
     {
       "name": "Nebula.Platform.dll",
-      "size": 110080,
-      "sha": "5928701eaec43b28ae1578cb964cb82ab3fcead2b4a29e0b9b5fe683d0aa57a4",
-      "packedSize": 45430,
-      "packedSha": "d2ffe5d6eb9fd7d6b7f730d5f14ffcee55ab6f68db0972e2fe91a52e978de0e5"
+      "size": 110592,
+      "sha": "c38fa00bf89b06bec46dedfe9681259900a6a7a64f4ac7d6b91581ad4b6a38c4",
+      "packedSize": 45727,
+      "packedSha": "1e52757f30b17fd281047131166a10ce803c99099e378b6856ed72eb896e112c"
     },
     {
       "name": "SDL2.dll",
@@ -1292,10 +1292,10 @@ XsATI8wjzk6fxYkE6IpOn4x8yOBzLdZvOLIFLBESCpW0JRf8Se7R1qngzF/pdBi0IfxkHWwV3uIBtqjp
     },
     {
       "name": "THIRD-PARTY.txt",
-      "size": 89314,
-      "sha": "ea89bf23776f332f328073a8c51d4bc526a15723f5c3b5e8e9f1d6917bc6850f",
-      "packedSize": 15326,
-      "packedSha": "0022bf9e41a905bee9355dbae086928d89f559d264667e5da16332ff2f2d7b99"
+      "size": 267215,
+      "sha": "f1ff414818d03d77f29e0e646d7527a8f37dd44f4efe2e0fcf194d67f988f8ed",
+      "packedSize": 58242,
+      "packedSha": "65d29af9f26d4d0f138bb357cf9e3b1bf5bcfde9f921e5235d59c66a84dd7bcc"
     },
     {
       "name": "WindowsBase.dll",
@@ -1408,6 +1408,13 @@ XsATI8wjzk6fxYkE6IpOn4x8yOBzLdZvOLIFLBESCpW0JRf8Se7R1qngzF/pdBi0IfxkHWwV3uIBtqjp
       "sha": "8ca03b8bb720759bf85c4ff454409b5d78677dbdfff54b21896c0b12f074ee01",
       "packedSize": 33096,
       "packedSha": "5343659651d08f221802a741559dd0964d1d33bc32e86160df4c27b30764a64d"
+    },
+    {
+      "name": "openal-soft-1.24.3.tar.bz2",
+      "size": 1025568,
+      "sha": "cb5e6197a1c0da0edcf2a81024953cc8fa8545c3b9474e48c852af709d587892",
+      "packedSize": 1018488,
+      "packedSha": "ff9b5ca6d3849e5a088d0c608c097cd4d999b2569be7c331b35f307a94421f62"
     },
     {
       "name": "openal.dll",
